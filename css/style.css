@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
+
+:root {
+    --pink-brand: #ec4899;
+    --dark-slate: #0f172a;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FCFAFA;
+}
+
+.brand-font {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Luxury Glass Navigation */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+/* Product Card Effects */
+.product-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.image-zoom {
+    transition: transform 0.8s ease;
+}
+
+.product-card:hover .image-zoom {
+    transform: scale(1.1);
+}
+
+/* Pre-order Pulse Animation */
+.preorder-pulse {
+    animation: pulse-ring 2s infinite;
+}
+
+@keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.4); }
+    70% { box-shadow: 0 0 0 12px rgba(236, 72, 153, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(236, 72, 153, 0); }
+}
+
+/* Custom Scrollbar for a premium feel */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #ec4899;
+    border-radius: 10px;
+}
+
+.hamburger {
+    user-select: none;
+    transition: transform 0.2s ease;
+}
+
+.hamburger:active {
+    transform: scale(0.9);
+    color: #ec4899; /* Turns pink when tapped */
+}
+
+.hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    line-height: 1; /* Stops the text height from pushing it down */
+}
+
+/* Force the menu to disappear completely */
+#mobile-menu.hidden {
+    display: none !important;
+}
+
+/* Force the menu to be a solid white wall on top of everything */
+#mobile-menu {
+    display: flex !important;
+    background-color: #ffffff !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Custom Social Icon Buttons */
+.socials.buttons {
+    display: flex;
+    justify-content: center; /* Center them for the new layout */
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #fff !important;
+  font-size: 18px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.tiktok    { background: #000000; border: 1px solid #333; }
+.whatsapp  { background: #25d366; }

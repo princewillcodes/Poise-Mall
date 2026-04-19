@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-Order Service | Poise Mall</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white text-slate-900">
+
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-[9999] flex flex-col items-center justify-center space-y-10">
+        <div class="absolute top-6 right-8 text-4xl cursor-pointer text-slate-900" onclick="toggleMenu()">✕</div>
+        <a href="index.html" onclick="toggleMenu()" class="text-4xl font-bold text-slate-900">Home</a>
+        <a href="shop.html" onclick="toggleMenu()" class="text-4xl font-bold text-slate-900">Shop</a>
+        <a href="preorder.html" onclick="toggleMenu()" class="text-4xl font-bold text-pink-500">Pre-Orders</a>
+    </div>
+
+    <nav class="fixed top-0 left-0 w-full z-[100] bg-white/90 backdrop-blur-md border-b border-pink-50">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <img src="logo.png" alt="Poise Mall Logo" class="h-10 w-10 object-cover rounded-full bg-slate-50 border border-pink-50">
+                <span class="text-2xl brand-font font-bold text-slate-900 shrink-0">
+                    Poise<span class="text-pink-500">Mall</span>
+                </span>
+            </a>
+        
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-600">
+                <a href="index.html" class="hover:text-pink-500 transition">Home</a>
+                <a href="shop.html" class="hover:text-pink-500 transition">Shop</a>
+                <a href="preorder.html" class="text-pink-500">Pre-Orders</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/233536969751" target="_blank" class="hidden md:block bg-slate-900 text-white px-6 py-2 rounded-full text-xs font-bold uppercase hover:bg-pink-500 transition-all">WhatsApp Concierge</a>
+                <div class="hamburger md:hidden text-3xl cursor-pointer text-slate-900 p-2" onclick="toggleMenu()">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-20 px-6 bg-slate-50 text-center">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <span class="text-pink-500 font-black uppercase tracking-[0.3em] text-xs">Global Curation Service</span>
+            <h1 class="text-5xl md:text-7xl font-bold brand-font text-slate-900 italic">Pre-Order <span class="text-pink-500">Service.</span></h1>
+            <p class="text-slate-500 text-lg leading-relaxed">
+                Can't find what you're looking for in our shop? We help you source and import premium items directly to your doorstep in Ghana.
+            </p>
+        </div>
+    </header>
+
+    <section class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="space-y-6">
+                <div class="w-12 h-12 bg-pink-500 text-white flex items-center justify-center rounded-full font-bold text-xl shadow-lg shadow-pink-200">1</div>
+                <h3 class="text-2xl font-bold brand-font">Send Request</h3>
+                <p class="text-slate-500 leading-relaxed">Send us a photo or a link of the item you want. We source from trusted global retailers to ensure authenticity.</p>
+            </div>
+            <div class="space-y-6">
+                <div class="w-12 h-12 bg-slate-900 text-white flex items-center justify-center rounded-full font-bold text-xl shadow-lg shadow-slate-200">2</div>
+                <h3 class="text-2xl font-bold brand-font">Quotation</h3>
+                <p class="text-slate-500 leading-relaxed">We provide a clear breakdown including the item price and estimated shipping costs based on weight.</p>
+            </div>
+            <div class="space-y-6">
+                <div class="w-12 h-12 bg-slate-900 text-white flex items-center justify-center rounded-full font-bold text-xl shadow-lg shadow-slate-200">3</div>
+                <h3 class="text-2xl font-bold brand-font">Secure Order</h3>
+                <p class="text-slate-500 leading-relaxed">Confirm with payment. We handle the rest—from international logistics to customs clearance in Ghana.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6">
+        <div class="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 md:p-20 text-center text-white relative overflow-hidden">
+            <div class="relative z-10 space-y-8">
+                <h2 class="text-4xl md:text-5xl font-bold brand-font">Ready to import your <br><span class="text-pink-500">Dream Piece?</span></h2>
+                <p class="text-slate-400 max-w-xl mx-auto text-lg">Click the button below to start a conversation with us on WhatsApp. Please have a photo of your item ready!</p>
+                <a href="https://wa.me/233536969751?text=Hello%20Poise%20Mall!%20🌟%20I%20would%20like%20to%20request%20a%20pre-order%20for%20an%20item." 
+                   class="inline-block bg-pink-500 hover:bg-white hover:text-slate-900 text-white px-12 py-5 rounded-full font-bold uppercase tracking-widest transition-all transform hover:scale-105">
+                    Start My Request
+                </a>
+            </div>
+            <div class="absolute top-[-20%] right-[-10%] w-64 h-64 bg-pink-500/10 rounded-full blur-3xl"></div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-slate-50 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold brand-font mb-12 text-center">Important Policies</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-slate-100">
+                    <h4 class="font-bold text-pink-500 mb-2">Delivery Timeline</h4>
+                    <p class="text-sm text-slate-500">Orders typically arrive in 45-60 days. This includes international transit and local customs processing.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-100">
+                    <h4 class="font-bold text-pink-500 mb-2">Refund Policy</h4>
+                    <p class="text-sm text-slate-500">Once payment is processed, pre-orders are final and non-refundable due to the nature of global sourcing.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-100">
+                    <h4 class="font-bold text-pink-500 mb-2">Nationwide Shipping</h4>
+                    <p class="text-sm text-slate-500">While based in Kumasi, we ship to all regions in Ghana via reliable courier services at affordable rates.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-slate-100">
+                    <h4 class="font-bold text-pink-500 mb-2">Weight-Based Fees</h4>
+                    <p class="text-sm text-slate-500">Shipping costs are calculated by weight. Final shipping fees will be confirmed once the item arrives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white pt-16 pb-10 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col items-center text-center space-y-8 mb-16">
+                <a href="index.html" class="flex flex-col items-center gap-4 group">
+                    <img src="logo.png" alt="Poise Mall Logo" class="h-20 w-20 object-cover rounded-full bg-white border-2 border-pink-500 transition-transform group-hover:scale-105">
+                    <span class="text-4xl brand-font font-bold text-white tracking-tight">
+                        Poise<span class="text-pink-500">Mall</span>
+                    </span>
+                </a>
+                <div class="socials buttons">
+                    <a href="https://www.instagram.com/poise.mall" target="_blank" class="social-icon instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@poise.mall" target="_blank" class="social-icon tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/233536969751" target="_blank" class="social-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-slate-500 text-[10px] uppercase tracking-widest font-bold">&copy; 2026 Poise Mall. All rights reserved.</p>
+                <div class="flex gap-8 text-[10px] uppercase tracking-widest font-black text-slate-500">
+                    <span>Kumasi, Ghana</span>
+                    <a href="#" class="hover:text-pink-500 transition">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

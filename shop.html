@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Collection | Poise Mall</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white text-slate-900">
+
+    <div id="mobile-menu" class="hidden fixed inset-0 bg-white z-[9999] flex flex-col items-center justify-center space-y-10">
+        <div class="absolute top-6 right-8 text-4xl cursor-pointer text-slate-900" onclick="toggleMenu()">✕</div>
+        <a href="index.html" onclick="toggleMenu()" class="brand-font text-4xl font-bold">Home</a>
+        <a href="shop.html" onclick="toggleMenu()" class="brand-font text-4xl font-bold text-pink-500">Shop</a>
+        <a href="preorder.html" onclick="toggleMenu()" class="brand-font text-4xl font-bold">Pre-Orders</a>
+        <button onclick="requestPreOrder(); toggleMenu();" class="bg-slate-900 text-white px-8 py-3 rounded-full font-bold uppercase tracking-widest text-sm">Import Request</button>
+    </div>
+
+    <nav class="fixed top-0 left-0 w-full z-[100] bg-white/90 backdrop-blur-md border-b border-pink-50">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+            
+            <a href="index.html" class="flex items-center gap-3">
+                    <img src="logo.png" alt="Poise Mall Logo" 
+                    class="h-10 w-10 object-cover rounded-full bg-slate-50 border border-pink-50">
+                <span class="text-2xl brand-font font-bold text-slate-900 shrink-0">
+                    Poise<span class="text-pink-500">Mall</span>
+                </span>
+            </a>
+
+            
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-600">
+                <a href="index.html" class="hover:text-pink-500 transition">Home</a>
+                <a href="shop.html" class="text-pink-500 font-black">Shop</a>
+                <a href="preorder.html" class="hover:text-pink-500 transition">Pre-Orders</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button onclick="requestPreOrder()" class="hidden md:block bg-slate-900 text-white px-6 py-2 rounded-full text-xs font-bold uppercase hover:bg-pink-500 transition-all">
+                    Import Request
+                </button>
+                <div class="hamburger md:hidden text-3xl cursor-pointer text-slate-900 p-2" onclick="toggleMenu()">☰</div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="fixed top-[68px] left-0 w-full bg-white/95 backdrop-blur-md z-40 border-b border-pink-50 overflow-x-auto">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex gap-3 md:gap-6">
+            <a href="#bags" class="whitespace-nowrap border border-slate-200 text-slate-600 px-5 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:border-pink-500 hover:text-pink-500 transition">
+                Bags
+            </a>
+            <a href="#box" class="whitespace-nowrap border border-slate-200 px-5 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:border-pink-500 transition text-slate-600 hover:text-pink-500">
+                Jewellry Box
+            </a>
+            <a href="#lipstick" class="whitespace-nowrap border border-slate-200 px-5 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:border-pink-500 transition text-slate-600 hover:text-pink-500">
+                Lipstick
+            </a>
+           
+        </div>
+    </div>
+
+    <header class="pt-48 pb-12 px-6 text-center">
+        <h1 class="text-5xl md:text-7xl font-bold brand-font text-slate-900">Our Collection</h1>
+        <p class="text-slate-500 mt-4 max-w-xl mx-auto italic">Refined accessories for your everyday lifestyle.</p>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-6 pb-24">
+        <div id="bags" class="mb-24 pt-10">
+            <div class="flex items-center gap-4 mb-10">
+                <h2 class="text-3xl font-bold brand-font">Elegant Bags</h2>
+                <div class="h-[1px] bg-pink-100 flex-grow"></div>
+            </div>
+            <div id="bags-grid" class="grid grid-cols-1 md:grid-cols-3 gap-10"></div>
+        </div>
+
+        <div id="box" class="mb-24 pt-10">
+            <div class="flex items-center gap-4 mb-10">
+                <h2 class="text-3xl font-bold brand-font">Storage & Organization</h2>
+                <div class="h-[1px] bg-pink-100 flex-grow"></div>
+            </div>
+            <div id="box-grid" class="grid grid-cols-1 md:grid-cols-3 gap-10"></div>
+        </div>
+
+        <div id="lipstick" class="mb-24 pt-10">
+            <div class="flex items-center gap-4 mb-10">
+                <h2 class="text-3xl font-bold brand-font">No More Dry Lips</h2>
+                <div class="h-[1px] bg-pink-100 flex-grow"></div>
+            </div>
+            <div id="lipstick-grid" class="grid grid-cols-1 md:grid-cols-3 gap-10"></div>
+        </div>
+
+    </main>
+
+    <footer class="bg-slate-900 text-white pt-16 pb-10 px-6">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col items-center text-center space-y-8 mb-16">
+            
+            <a href="index.html" class="flex flex-col items-center gap-4 group">
+                <img src="logo.png" alt="Poise Mall Logo" 
+                     class="h-20 w-20 object-cover rounded-full bg-white border-2 border-pink-500 transition-transform group-hover:scale-105">
+                <span class="text-4xl brand-font font-bold text-white tracking-tight">
+                    Poise<span class="text-pink-500">Mall</span>
+                </span>
+            </a>
+
+            <div class="socials buttons">
+                <a href="https://www.instagram.com/poise.mall?igsh=MTVxMTQ0emI5YXQyOQ==" target="_blank" class="social-icon instagram" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@poise.mall?_r=1&_t=ZS-95elGr92Nom" target="_blank" class="social-icon tiktok" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+                <a href="https://api.whatsapp.com/send/?phone=233536969751&text=Hello,&type=phone_number&app_absent=0utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGn7drvNaC3vaTz8DNreK_8AWG70tAdTvtlDsfgt2Y03y1F3hlsqOnucN8HPBU_aem_cE3tBe4lVcgZrtsWC2Oh7Q&e=AT4VlEBHtTBKeRfdOKmJ0d7a1kKRNLbFER2UEzjk4rBnsKbpv1VB8lbckM5kynMzveCW9QHVHajflzLZ8hFeM8Sf2Q7Ncwh5ArId9s-Bjg" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="pt-10 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-slate-500 text-[10px] uppercase tracking-widest font-bold">
+                &copy; 2025 Poise Mall. All rights reserved.
+            </p>
+            <div class="flex gap-8 text-[10px] uppercase tracking-widest font-black text-slate-500">
+                <span>Kumasi, Ghana</span>
+                <a href="#" class="hover:text-pink-500 transition">Privacy Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
